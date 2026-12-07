@@ -1,0 +1,20 @@
+{
+  "name": "konoha",
+  "package": "konoha",
+  "version": "1.0.0",
+  "title": "مكتبة konoha — مكتبة konoha للغة APL للغة APL",
+  "description": "مكتبة konoha للغة APL. كلمات عربية للغة APL تلف حزمة konoha.",
+  "entry": "konoha_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "konoha"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "konoha"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-konoha"
+}
