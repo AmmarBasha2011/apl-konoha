@@ -3,7 +3,7 @@
  "package": "konoha",
  "version": "1.0.0",
  "title": "مكتبة konoha للغة APL",
- "description": "مكتبة konoha للغة APL. كلمات عربية للغة APL تلف حزمة konoha.",
+ "description": "خدمة تقطيع النصوص دفعة واحدة بأسماء عربية: تطبيق الواجهة ومعاملات التقطيع.",
  "entry": "konoha_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
